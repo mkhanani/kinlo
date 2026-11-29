@@ -1,0 +1,4 @@
+
+(kinlo:11509): dbind-WARNING **: 07:26:29.622: AT-SPI: Error retrieving accessibility bus address: org.freedesktop.DBus.Error.ServiceUnknown: The name org.a11y.Bus was not provided by any .service files
+
+(kinlo:11739): dbind-WARNING **: 07:27:28.443: AT-SPI: Error retrieving accessibility bus address: org.freedesktop.DBus.Error.ServiceUnknown: The name org.a11y.Bus was not provided by any .service files
